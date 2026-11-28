@@ -1,0 +1,25 @@
+{
+  "vertices": [
+    { "id": "A", "x": 1, "y": 0 },
+    { "id": "B", "x": 3, "y": 0 },
+    { "id": "C", "x": 4, "y": 2 },
+    { "id": "D", "x": 3, "y": 4 },
+    { "id": "E", "x": 1, "y": 4 },
+    { "id": "F", "x": 0, "y": 2 },
+    { "id": "H", "x": 2, "y": 2 }
+  ],
+  "edges": [
+    { "id": "AB", "from": "A", "to": "B", "cost": 2 },
+    { "id": "BC", "from": "B", "to": "C", "cost": 1 },
+    { "id": "CD", "from": "C", "to": "D", "cost": 2 },
+    { "id": "DE", "from": "D", "to": "E", "cost": 9 },
+    { "id": "EF", "from": "E", "to": "F", "cost": 9 },
+    { "id": "FA", "from": "F", "to": "A", "cost": 9 },
+    { "id": "AH", "from": "A", "to": "H", "cost": 5 },
+    { "id": "BH", "from": "B", "to": "H", "cost": 5 },
+    { "id": "CH", "from": "C", "to": "H", "cost": 5 },
+    { "id": "DH", "from": "D", "to": "H", "cost": 5 },
+    { "id": "EH", "from": "E", "to": "H", "cost": 2 },
+    { "id": "FH", "from": "F", "to": "H", "cost": 2 }
+  ]
+}
